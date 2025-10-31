@@ -1,0 +1,8 @@
+services:
+  web:
+    image: nginx:stable
+    ports:
+      - "80:80"             # mapea puerto 80 del host al contenedor
+    volumes:
+      - ./src:/usr/share/nginx/html  # monta tu carpeta src dentro del contenedor
+    restart: unless-stopped
